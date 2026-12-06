@@ -1,4 +1,4 @@
-with open("text.txt") as f:
+with open("Day1/text.txt") as f:
     nums = f.read().splitlines()
         
 d = {}
